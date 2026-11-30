@@ -10,8 +10,8 @@ authors:
     affiliation: James Cook University
     orcid: 'https://orcid.org/0009-0003-9892-1368'
   - given-names: William
-    name-particle: D.
     family-names: Masson
+    name-particle: D.
     email: william.masson@jcu.edu.au
     affiliation: James Cook University
     orcid: 'https://orcid.org/0009-0008-0413-5283'
@@ -21,14 +21,14 @@ authors:
     affiliation: James Cook University
     orcid: 'https://orcid.org/0009-0002-5013-1677'
   - given-names: Benjamin
-    name-particle: S.C.
     family-names: Steer
+    name-particle: S.C.
     email: benjamin.steer@jcu.edu.au
     affiliation: James Cook University
     orcid: 'https://orcid.org/0000-0001-8242-8358'
   - given-names: Robert
-    name-particle: F.
     family-names: Canto
+    name-particle: F.
     email: robert.canto@jcu.edu.au
     orcid: 'https://orcid.org/0000-0002-4327-2626'
     affiliation: James Cook University
@@ -39,8 +39,8 @@ authors:
     family-names: Lynn
     affiliation: James Cook University
   - given-names: Benjamin
-    name-particle: J.
     family-names: Cresswell
+    name-particle: J.
     email: benjamin.cresswell@jcu.edu.au
     affiliation: James Cook University
   - given-names: Naema
@@ -48,18 +48,18 @@ authors:
     email: naema.grosdubois@jcu.edu.au
     affiliation: James Cook University
   - given-names: Thomas
-    name-particle: J.
     family-names: Lloyd
+    name-particle: J.
     email: tom.lloyd@jcu.edu.au
     affiliation: James Cook University
   - given-names: Alys
-    name-particle: A.
     family-names: Young
+    name-particle: A.
     email: alys.young@jcu.edu.au
     affiliation: James Cook University
   - given-names: Nicholas
-    name-particle: J.
     family-names: Murray
+    name-particle: J.
     email: nicholas.murray@jcu.edu.au
     affiliation: James Cook University
     orcid: 'https://orcid.org/0000-0002-4008-3053'
