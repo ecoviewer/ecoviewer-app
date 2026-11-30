@@ -1,0 +1,79 @@
+cff-version: 1.2.0
+title: Global Ecology Lab Spatial Data Viewers -  Ecoviewer
+message: >-
+  If you use this dataset, please cite it using the metadata
+  from this file.
+authors:
+  - given-names: Dhruv
+    family-names: Narayan
+    email: dhruv.narayan@jcu.edu.au
+    affiliation: James Cook University
+    orcid: 'https://orcid.org/0009-0003-9892-1368'
+  - given-names: William
+    name-particle: D.
+    family-names: Masson
+    email: william.masson@jcu.edu.au
+    affiliation: James Cook University
+    orcid: 'https://orcid.org/0009-0008-0413-5283'
+  - given-names: Rebecca
+    family-names: Saunders
+    email: rebecca.saunders@jcu.edu.au
+    affiliation: James Cook University
+    orcid: 'https://orcid.org/0009-0002-5013-1677'
+  - given-names: Benjamin
+    name-particle: S.C.
+    family-names: Steer
+    email: benjamin.steer@jcu.edu.au
+    affiliation: James Cook University
+    orcid: 'https://orcid.org/0000-0001-8242-8358'
+  - given-names: Robert
+    name-particle: F.
+    family-names: Canto
+    email: robert.canto@jcu.edu.au
+    orcid: 'https://orcid.org/0000-0002-4327-2626'
+    affiliation: James Cook University
+  - given-names: Tess
+    family-names: Harmer
+    affiliation: James Cook University
+  - given-names: Alli
+    family-names: Lynn
+    affiliation: James Cook University
+  - given-names: Benjamin
+    name-particle: J.
+    family-names: Cresswell
+    email: benjamin.cresswell@jcu.edu.au
+    affiliation: James Cook University
+  - given-names: Naema
+    family-names: Gros-Dubois
+    email: naema.grosdubois@jcu.edu.au
+    affiliation: James Cook University
+  - given-names: Thomas
+    name-particle: J.
+    family-names: Lloyd
+    email: tom.lloyd@jcu.edu.au
+    affiliation: James Cook University
+  - given-names: Alys
+    name-particle: A.
+    family-names: Young
+    email: alys.young@jcu.edu.au
+    affiliation: James Cook University
+  - given-names: Nicholas
+    name-particle: J.
+    family-names: Murray
+    email: nicholas.murray@jcu.edu.au
+    affiliation: James Cook University
+    orcid: 'https://orcid.org/0000-0002-4008-3053'
+repository-code: 'https://github.com/ecoviewer/ecoviewer-app'
+url: 'https://www.globalecologylab.org/'
+abstract: >-
+  The Global Ecology Lab Spatial Data Viewers are a set of global reference library of spatial datasets
+  hosted on a Google Earth Engine Application to help with building environemntal 
+  context and creating high confidence records of tererestrial ecosystem occourances
+  to help support the Global Ecosystems Atlas. This repository holds all the relavent java-script code to 
+  setup the earth engine application.
+keywords:
+  - ecosystem
+  - spatial data
+  - global ecosystem typology
+  - biodiversity data
+license: CC-BY-4.0
