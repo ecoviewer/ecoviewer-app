@@ -57,7 +57,8 @@ The dark home-tab basemap uses the [Snazzy Maps GEE library](https://github.com/
 
 ---
 
-Citation
+## Citation
+
 Please use the following citation to cite the global ecology lab spatial data viewers:
 
 Narayan, D., D. Masson, W., Saunders, R., S.C. Steer, B., F. Canto, R., Harmer, T., Lynn, A., J. Cresswell, B., Gros-Dubois, N., J. Lloyd, T., A. Young, A., & J. Murray, N. Global Ecology Lab Spatial Data Viewers -  Ecoviewer [Computer software]. https://github.com/ecoviewer/ecoviewer-app
